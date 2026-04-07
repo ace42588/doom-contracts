@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Editor backups
+*~
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node (tooling / consumers)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Build / cache (if introduced later)
+dist/
+build/
+*.tsbuildinfo
